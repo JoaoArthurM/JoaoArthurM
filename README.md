@@ -23,12 +23,6 @@
 
 <p><b>Production Analyst · Developer · Data Viz Builder</b></p>
 
-<p>
-  📍 Goiânia, GO · Brasil<br>
-  🏭 Bonfrigo · Frigosuíno Sol Nascente<br>
-  📊 Dashboards operacionais · SQL · Automação em Excel
-</p>
-
 <a href="https://www.linkedin.com/in/arthur-macedo-956842238/">
   <img src="https://img.shields.io/badge/LinkedIn-arthur--macedo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
