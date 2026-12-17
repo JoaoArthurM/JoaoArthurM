@@ -4,9 +4,6 @@
 
 <img src="./contributions.svg" width="860" alt="Arthur's GitHub contribution graph" />
 
-<br>
-<br>
-
 <h3><code>arthur@github ~ $ whoami</code></h3>
 
 <table>
@@ -15,9 +12,6 @@
 <td valign="top"><img src="./info-card.svg" width="490" alt="Arthur Macedo — stack info" /></td>
 </tr>
 </table>
-
-<br>
-<br>
 
 <h3><code>arthur@github ~ $ ./links.sh</code></h3>
 
