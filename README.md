@@ -2,7 +2,7 @@
 
 <h3><code>arthur@github ~ $ ./contributions.sh</code></h3>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoArthurM&bg_color=0d1117&color=7ee787&line=39d353&point=7ee787&area=true&area_color=0d1117&hide_border=true" width="860" alt="Arthur's GitHub contribution graph" />
+<img src="./contributions.svg" width="860" alt="Arthur's GitHub contribution graph" />
 
 <br>
 <br>
@@ -23,8 +23,17 @@
 
 <p><b>Production Analyst · Developer · Data Viz Builder</b></p>
 
+<p>
+  📍 Goiânia, GO · Brasil<br>
+  🏭 Bonfrigo · Frigosuíno Sol Nascente<br>
+  📊 Dashboards operacionais · SQL · Automação em Excel
+</p>
+
 <a href="https://www.linkedin.com/in/arthur-macedo-956842238/">
   <img src="https://img.shields.io/badge/LinkedIn-arthur--macedo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:joaoarthurm@gmail.com">
+  <img src="https://img.shields.io/badge/Email-joaoarthurm%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br>
